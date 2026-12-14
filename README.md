@@ -216,7 +216,6 @@
 | **🌊 Tide Wellness Tracker** | Minimalist daily habit & wellness tracking web app with smooth state feedback | `HTML5` `CSS3` `JS` | [Live ↗](https://tide-wellness-tracker.vercel.app) · [Code](https://github.com/yasmeeNelameer/tide-wellness-tracker) |
 | **💻 NovuriTech** | Sleek modern technology agency & digital services brand website | `HTML5` `CSS3` `JS` | [Live ↗](https://novuri-tech.vercel.app) · [Code](https://github.com/yasmeeNelameer/NovuriTech) |
 | **🧶 Lulu Handmade** | Curated artisan & handmade craft visual showcase storefront | `HTML5` `CSS3` | [Live ↗](https://lulu-handmade.vercel.app) · [Code](https://github.com/yasmeeNelameer/luluHandmade) |
-| **✨ Then** | Clean responsive editorial web experience deployed on Vercel | `HTML5` `CSS3` | [Live ↗](https://thenproject10.vercel.app) · [Code](https://github.com/yasmeeNelameer/Then) |
 | **🎯 Codveda Landing Page** | Responsive landing page crafted during Front-End internship at Codveda Tech | `HTML5` `CSS3` `JS` | [Code](https://github.com/yasmeeNelameer/codveda-landing-page) |
 
 #### ⚛️ React, E-Commerce & Management Applications
