@@ -1,0 +1,70 @@
+<svg width="1200" height="125" viewBox="0 0 1200 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="125" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0A16"/>
+      <stop offset="50%" stop-color="#141321"/>
+      <stop offset="100%" stop-color="#161128"/>
+    </linearGradient>
+
+    <linearGradient id="fBorder" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="wave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="wave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <clipPath id="fClip">
+      <rect x="1" y="1" width="1198" height="123" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .f-main {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #F8FAFC;
+      letter-spacing: 0.3px;
+    }
+    .f-sub {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      fill: #C084FC;
+      letter-spacing: 0.8px;
+    }
+    .w-a { animation: driftA 8s ease-in-out infinite; }
+    .w-b { animation: driftB 10s ease-in-out infinite; }
+    @keyframes driftA {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-28px); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(28px); }
+    }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="1200" height="125" fill="url(#fBg)"/>
+
+    <!-- Subtle Animated Aurora Horizon Waves -->
+    <path class="w-a" d="M-40 92 Q 200 58, 460 88 T 960 84 T 1260 90 L 1260 130 L -40 130 Z" fill="url(#wave1)"/>
+    <path class="w-b" d="M-40 102 Q 280 72, 580 98 T 1120 90 T 1260 100 L 1260 130 L -40 130 Z" fill="url(#wave2)"/>
+
+    <text x="600" y="50" text-anchor="middle" class="f-main">Crafted with curiosity, data &amp; clean code — Yasmeen Moaz</text>
+    <text x="600" y="76" text-anchor="middle" class="f-sub">ALWAYS LEARNING · ALWAYS SHIPPING · OPEN FOR NEW IDEAS</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="123" rx="18" stroke="url(#fBorder)" stroke-width="1.2"/>
+</svg>
