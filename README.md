@@ -112,7 +112,9 @@
         <code>React</code> <code>Tailwind CSS</code> <code>Vite</code> <code>Express</code> <code>Motion</code>
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Full--Stack_React-A855F7?style=flat-square&logo=react&logoColor=white" alt="Full-Stack React" />
+        <a href="https://github.com/yasmeeNelameer/mawaredna-mostaqbalna">
+          <img src="https://img.shields.io/badge/View_Code-A855F7?style=flat-square&logo=github&logoColor=white" alt="Mawaredna Code" />
+        </a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -143,7 +145,9 @@
         <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code> <code>ERP UI</code> <code>LocalStorage</code>
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Admin_%2B_Client_Portal-38BDF8?style=flat-square&logo=javascript&logoColor=141321" alt="ElectroInstallment" />
+        <a href="https://github.com/yasmeeNelameer/electro-installment">
+          <img src="https://img.shields.io/badge/View_Code-38BDF8?style=flat-square&logo=github&logoColor=white" alt="ElectroInstallment Code" />
+        </a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -171,7 +175,9 @@
         <code>React</code> <code>Vite</code> <code>React Router</code> <code>RTL Design</code>
       </p>
       <p>
-        <img src="https://img.shields.io/badge/React_SPA-F472B6?style=flat-square&logo=react&logoColor=white" alt="CloudNote React SPA" />
+        <a href="https://github.com/yasmeeNelameer/cloudnote-website">
+          <img src="https://img.shields.io/badge/View_Code-F472B6?style=flat-square&logo=github&logoColor=white" alt="CloudNote Code" />
+        </a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -183,8 +189,11 @@
         <code>Power BI</code> <code>Python</code> <code>Pandas</code> <code>Jupyter</code> <code>SQL</code>
       </p>
       <p>
+        <a href="https://github.com/yasmeeNelameer/powerbi-sales-dashboards">
+          <img src="https://img.shields.io/badge/Power_BI_Repo-A855F7?style=flat-square&logo=github&logoColor=white" alt="Power BI Dashboards" />
+        </a>
         <a href="https://github.com/yasmeeNelameer/OIBSIP">
-          <img src="https://img.shields.io/badge/View_Notebooks-38BDF8?style=flat-square&logo=jupyter&logoColor=white" alt="OIBSIP Notebooks" />
+          <img src="https://img.shields.io/badge/OIBSIP_Notebooks-38BDF8?style=flat-square&logo=jupyter&logoColor=white" alt="OIBSIP Notebooks" />
         </a>
       </p>
     </td>
@@ -211,19 +220,18 @@
 | **🎯 Codveda Landing Page** | Responsive landing page crafted during Front-End internship at Codveda Tech | `HTML5` `CSS3` `JS` | [Code](https://github.com/yasmeeNelameer/codveda-landing-page) |
 
 #### ⚛️ React, E-Commerce & Management Applications
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **🌴 Tamra (تمرة)** | Modern brand & product storefront web application built with React | `React` `CSS3` `JS` |
-| **🎓 Student Management App** | Interactive student records & management frontend built with React | `React` `JavaScript` |
-| **⌚ Chrono Luxe** | Luxury watch Arabic e-commerce storefront with interactive product showcase | `HTML5` `CSS3` `JS` |
-| **💄 Mikb Beauty** | Cosmetics & skincare brand storefront with editorial product galleries | `HTML5` `CSS3` `JS` |
-| **🛒 WP Store** | Headless/local WordPress Playground e-commerce storefront blueprint | `WordPress` `Node.js` |
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **🌴 Tamra (تمرة)** | Modern brand & product storefront web application built with React | `React` `CSS3` `JS` | [Code](https://github.com/yasmeeNelameer/tamra-store) |
+| **🎓 Student Management App** | Interactive student records & management frontend built with React | `React` `JavaScript` | [Code](https://github.com/yasmeeNelameer/students-management-app) |
+| **⌚ Chrono Luxe** | Luxury watch Arabic e-commerce storefront with interactive product showcase | `HTML5` `CSS3` `JS` | [Code](https://github.com/yasmeeNelameer/luxury-watch-store) |
+| **💄 Mikb Beauty** | Cosmetics & skincare brand storefront with editorial product galleries | `HTML5` `CSS3` `JS` | [Code](https://github.com/yasmeeNelameer/mikb-beauty-store) |
 
 #### 🤝 Social Impact & Healthcare Initiatives
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **🍽️ Rescue It (NTI)** | Surplus food-rescue & charity web hub with checkout, charity portal & dashboard | `HTML5` `CSS3` `JS` `JSON` | [Code](https://github.com/yasmeeNelameer/Rescue_It) |
-| **💉 Medicine Donation Hub** | Arabic medication donation & exchange platform connecting donors with patients | `HTML5` `CSS3` `JS` | Local Build |
+| **💉 Medicine Donation Hub** | Arabic medication donation & exchange platform connecting donors with patients | `HTML5` `CSS3` `JS` | [Code](https://github.com/yasmeeNelameer/medicine-donation-app) |
 
 </details>
 
