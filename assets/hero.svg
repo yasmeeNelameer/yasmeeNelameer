@@ -176,22 +176,22 @@
     <rect x="56" y="162" width="234" height="3" rx="1.5" fill="url(#accentLine)"/>
 
     <!-- Subtitle & Monospace Bio -->
-    <text x="56" y="198" class="subtitle">Applied AI &amp; Machine Learning  ·  Full-Stack Web Craft</text>
-    <text x="56" y="229" class="bio">Building predictive models, AI evaluator agents &amp; live web experiences from Egypt.</text>
+    <text x="56" y="198" class="subtitle">Applied AI &amp; Data Analytics  ·  React &amp; Full-Stack Web</text>
+    <text x="56" y="229" class="bio">Building ML models, AI agents, React apps &amp; Power BI dashboards from Egypt.</text>
 
     <!-- Capability Chips -->
     <g transform="translate(56, 254)">
-      <rect x="0" y="0" width="160" height="34" rx="10" fill="#1E1B33" fill-opacity="0.88" stroke="#A855F7" stroke-opacity="0.38"/>
+      <rect x="0" y="0" width="176" height="34" rx="10" fill="#1E1B33" fill-opacity="0.88" stroke="#A855F7" stroke-opacity="0.38"/>
       <circle cx="18" cy="17" r="4" fill="#A855F7"/>
-      <text x="31" y="21.5" class="chip-text">Python &amp; FastAPI</text>
+      <text x="31" y="21.5" class="chip-text">Python, ML &amp; Agents</text>
 
-      <rect x="174" y="0" width="166" height="34" rx="10" fill="#1E1B33" fill-opacity="0.88" stroke="#F472B6" stroke-opacity="0.38"/>
-      <circle cx="192" cy="17" r="4" fill="#F472B6"/>
-      <text x="205" y="21.5" class="chip-text">ML &amp; Data Science</text>
+      <rect x="190" y="0" width="184" height="34" rx="10" fill="#1E1B33" fill-opacity="0.88" stroke="#F472B6" stroke-opacity="0.38"/>
+      <circle cx="208" cy="17" r="4" fill="#F472B6"/>
+      <text x="221" y="21.5" class="chip-text">React, Tailwind &amp; UI</text>
 
-      <rect x="354" y="0" width="164" height="34" rx="10" fill="#1E1B33" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.38"/>
-      <circle cx="372" cy="17" r="4" fill="#38BDF8"/>
-      <text x="385" y="21.5" class="chip-text">Modern Web UI</text>
+      <rect x="388" y="0" width="186" height="34" rx="10" fill="#1E1B33" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.38"/>
+      <circle cx="406" cy="17" r="4" fill="#38BDF8"/>
+      <text x="419" y="21.5" class="chip-text">FastAPI, SQL &amp; BI</text>
     </g>
 
     <!-- Right Visual Centerpiece: Animated Neural Orbital Constellation -->

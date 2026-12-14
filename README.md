@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Yasmeen Moaz — AI & Full-Stack Web Developer" />
+  <img src="./assets/hero.svg" width="100%" alt="Yasmeen Moaz — AI, Data & Full-Stack Web Developer" />
 </div>
 
 <br />
@@ -30,22 +30,22 @@
     <td width="58%" valign="top">
       <h3>✦ About Me</h3>
       <p>
-        Hi, I'm <strong>Yasmeen Moaz</strong> — a <strong>Computer Science &amp; Artificial Intelligence</strong> student building at the intersection of <strong>applied machine learning</strong> and <strong>modern web engineering</strong>.
+        Hi, I'm <strong>Yasmeen Moaz</strong> — a <strong>Computer Science &amp; Artificial Intelligence</strong> student building across <strong>applied machine learning</strong>, <strong>data analytics &amp; BI</strong>, and <strong>modern React / full-stack web engineering</strong>.
       </p>
       <p>
-        I love taking complex ideas from raw data or rough sketches and turning them into <strong>usable, shipped products</strong> — whether that's a real-estate AI valuation engine with FastAPI &amp; Streamlit, an open-source AI evaluator agent, or clean responsive web apps deployed live on Vercel.
+        I enjoy turning raw datasets and product ideas into <strong>complete, usable software</strong> — from an Egyptian real-estate AI valuation API and plug-and-play AI evaluator agents, to React SaaS platforms, healthcare initiatives, installment ERP tools, and interactive Power BI dashboards.
       </p>
       <p>
-        <em>Always curious, always iterating, and obsessed with clarity in both code and design.</em>
+        <em>Always curious, always shipping, and obsessed with clarity in both code and user experience.</em>
       </p>
     </td>
     <td width="42%" valign="top">
       <h3>✦ At a Glance</h3>
       <ul>
         <li>🎓 <strong>Major:</strong> CS &amp; Artificial Intelligence</li>
-        <li>🧠 <strong>Focus:</strong> Applied AI, ML &amp; Full-Stack Web</li>
-        <li>💼 <strong>Internships:</strong> Codveda Tech &amp; Oasis Infobyte</li>
-        <li>🚀 <strong>Shipped:</strong> 5+ live web apps &amp; AI systems</li>
+        <li>🧠 <strong>Focus:</strong> AI/ML, React Full-Stack &amp; Data BI</li>
+        <li>💼 <strong>Programs:</strong> NTI · ITI · Codveda · OIBSIP</li>
+        <li>🚀 <strong>Portfolio:</strong> 20+ AI, Web &amp; Analytics projects</li>
         <li>📍 <strong>Based in:</strong> Egypt</li>
         <li>🤝 <strong>Open to:</strong> Internships, AI &amp; Web collabs</li>
       </ul>
@@ -60,23 +60,23 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="./assets/pillars.svg" width="100%" alt="Core Pillars: Applied AI & ML, Frontend Craft & UI, APIs & Deployment" />
+  <img src="./assets/pillars.svg" width="100%" alt="Core Pillars: Applied AI & Data BI, React & Modern UI, APIs, DBs & Systems" />
 </div>
 
 <br />
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                         SELECTED WORKS                          -->
+<!--                        FLAGSHIP PROJECTS                        -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## ✦ Selected Works
+## ✦ Flagship Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>🏛️ AQARIO — Egypt Real Estate Valuation AI</h4>
       <p>
-        End-to-end AI valuation system predicting sale &amp; monthly rental prices across all <strong>27 Egyptian governorates + North Coast</strong>, featuring a <strong>FastAPI</strong> REST backend, interactive <strong>Streamlit</strong> UI, vision analyzer, and <strong>Docker</strong> deployment.
+        End-to-end ML valuation system estimating sale &amp; monthly rental prices across all <strong>27 Egyptian governorates + North Coast</strong>, powered by a <strong>FastAPI</strong> backend, interactive <strong>Streamlit</strong> UI, vision analyzer, and <strong>Docker</strong> deployment.
       </p>
       <p>
         <code>Python</code> <code>scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code> <code>Docker</code>
@@ -90,7 +90,7 @@
     <td width="50%" valign="top">
       <h4>🧠 Graduation Project Feasibility Evaluator Agent</h4>
       <p>
-        Open-source, plug-and-play <strong>AI Evaluator Agent</strong> built for OpenCode &amp; modern LLMs. Evaluates any CS/AI graduation project across <strong>7 engineering dimensions</strong> and generates MVP scopes, risk matrices, and supervisor Q&amp;A.
+        Open-source, plug-and-play <strong>AI Evaluator Agent</strong> built for OpenCode &amp; modern LLMs. Audits any CS/AI graduation project across <strong>7 engineering dimensions</strong> and produces MVP scopes, risk matrices, and supervisor Q&amp;A.
       </p>
       <p>
         <code>AI Agents</code> <code>OpenCode</code> <code>Prompt Architecture</code> <code>LLMs</code>
@@ -104,9 +104,21 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4>🌿 Mawaredna Mostaqbalna — Agri-Sustainability App</h4>
+      <p>
+        Full-stack web platform showcasing organic sugarcane compost and sustainable agricultural solutions, engineered with <strong>React</strong>, <strong>Tailwind CSS</strong>, smooth <strong>Motion</strong> animations, and an <strong>Express</strong> server.
+      </p>
+      <p>
+        <code>React</code> <code>Tailwind CSS</code> <code>Vite</code> <code>Express</code> <code>Motion</code>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Full--Stack_React-A855F7?style=flat-square&logo=react&logoColor=white" alt="Full-Stack React" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4>🩸 CrimsonWay — Blood Donation Platform</h4>
       <p>
-        Full multi-page web platform connecting blood donors, recipients, and hospitals with smooth animations, donor registration flows, hospital dashboards, and profile management.
+        Multi-page healthcare platform connecting blood donors, patients, and hospitals with donor registration flows, hospital dashboards, profile views, and custom CSS/JS animations.
       </p>
       <p>
         <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>UI/UX</code>
@@ -120,46 +132,55 @@
         </a>
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h4>🌊 Tide — Daily Wellness Tracker</h4>
+      <h4>⚡ ElectroInstallment — Installment &amp; Inventory ERP</h4>
       <p>
-        Calm, minimalist wellness &amp; habit tracking web application engineered with responsive layouts and interactive state feedback for effortless daily check-ins.
+        Complete retail installment management system with admin &amp; customer portals: automated 6–24 month payment schedules, low-stock alerts, InstaPay / Vodafone Cash receipts, and JSON backup/restore.
       </p>
       <p>
-        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Vercel</code>
+        <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code> <code>ERP UI</code> <code>LocalStorage</code>
       </p>
       <p>
-        <a href="https://tide-wellness-tracker.vercel.app">
-          <img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=flat-square&logo=vercel&logoColor=white" alt="Tide Live" />
-        </a>
-        <a href="https://github.com/yasmeeNelameer/tide-wellness-tracker">
-          <img src="https://img.shields.io/badge/Source-1E1B33?style=flat-square&logo=github&logoColor=C084FC" alt="Tide Source" />
+        <img src="https://img.shields.io/badge/Admin_%2B_Client_Portal-38BDF8?style=flat-square&logo=javascript&logoColor=141321" alt="ElectroInstallment" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💊 Dawaey (دوائي) — Smart Pharmacy Platform</h4>
+      <p>
+        Collaborative online pharmacy &amp; medication ecosystem featuring medicine catalogs, patient dashboard, shopping cart, payment flow, nearby pharmacies directory, and medication donation modules.
+      </p>
+      <p>
+        <code>HTML5</code> <code>CSS3</code> <code>Bootstrap</code> <code>JavaScript</code>
+      </p>
+      <p>
+        <a href="https://github.com/salma7mohamed/Dawaey">
+          <img src="https://img.shields.io/badge/Team_Repo-A855F7?style=flat-square&logo=github&logoColor=white" alt="Dawaey Repo" />
         </a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🍽️ Rescue It — Food Rescue &amp; Charity Hub</h4>
+      <h4>📝 CloudNote — Arabic Dark-Mode SaaS Website</h4>
       <p>
-        Social-impact web application designed to reduce food waste by bridging surplus meals with charities and communities, complete with checkout flows, charity portals, and an admin dashboard.
+        Modern multi-page Arabic dark-theme SaaS notes website built with <strong>React</strong>, <strong>Vite</strong>, and <strong>React Router</strong> across Home, Features, How It Works, and validated Contact views.
       </p>
       <p>
-        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>JSON</code>
+        <code>React</code> <code>Vite</code> <code>React Router</code> <code>RTL Design</code>
       </p>
       <p>
-        <a href="https://github.com/yasmeeNelameer/Rescue_It">
-          <img src="https://img.shields.io/badge/View_Code-A855F7?style=flat-square&logo=github&logoColor=white" alt="Rescue It Code" />
-        </a>
+        <img src="https://img.shields.io/badge/React_SPA-F472B6?style=flat-square&logo=react&logoColor=white" alt="CloudNote React SPA" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>📊 OIBSIP — Data Analytics Suite</h4>
+      <h4>📊 BI Dashboards &amp; OIBSIP Data Analytics</h4>
       <p>
-        Data science &amp; exploratory analytics notebooks built during my Oasis Infobyte internship — covering <strong>Customer Segmentation</strong> and <strong>Retail Sales EDA</strong> with visual insights.
+        Interactive <strong>Power BI</strong> executive dashboards tracking regional sales, customer segments, and KPI targets — alongside Python/Jupyter <strong>Customer Segmentation</strong> &amp; <strong>Retail Sales EDA</strong> notebooks.
       </p>
       <p>
-        <code>Python</code> <code>Jupyter</code> <code>Pandas</code> <code>NumPy</code> <code>EDA</code>
+        <code>Power BI</code> <code>Python</code> <code>Pandas</code> <code>Jupyter</code> <code>SQL</code>
       </p>
       <p>
         <a href="https://github.com/yasmeeNelameer/OIBSIP">
@@ -170,19 +191,41 @@
   </tr>
 </table>
 
-<div align="center">
-  <sub>
-    <strong>More Live Shipped Experiences:</strong>
-    &nbsp;·&nbsp;
-    <a href="https://novuri-tech.vercel.app">NovuriTech ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://lulu-handmade.vercel.app">Lulu Handmade ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://thenproject10.vercel.app">Then ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/yasmeeNelameer/codveda-landing-page">Codveda Landing Page ↗</a>
-  </sub>
-</div>
+<br />
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                      FULL PROJECT ARCHIVE                       -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<details open>
+  <summary><strong>✦ Explore Full Project Archive (12+ Additional Shipped &amp; Built Projects)</strong> <sub>(click to collapse/expand)</sub></summary>
+  <br />
+
+#### 🌐 Live Shipped Web Experiences (Vercel)
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **🌊 Tide Wellness Tracker** | Minimalist daily habit & wellness tracking web app with smooth state feedback | `HTML5` `CSS3` `JS` | [Live ↗](https://tide-wellness-tracker.vercel.app) · [Code](https://github.com/yasmeeNelameer/tide-wellness-tracker) |
+| **💻 NovuriTech** | Sleek modern technology agency & digital services brand website | `HTML5` `CSS3` `JS` | [Live ↗](https://novuri-tech.vercel.app) · [Code](https://github.com/yasmeeNelameer/NovuriTech) |
+| **🧶 Lulu Handmade** | Curated artisan & handmade craft visual showcase storefront | `HTML5` `CSS3` | [Live ↗](https://lulu-handmade.vercel.app) · [Code](https://github.com/yasmeeNelameer/luluHandmade) |
+| **✨ Then** | Clean responsive editorial web experience deployed on Vercel | `HTML5` `CSS3` | [Live ↗](https://thenproject10.vercel.app) · [Code](https://github.com/yasmeeNelameer/Then) |
+| **🎯 Codveda Landing Page** | Responsive landing page crafted during Front-End internship at Codveda Tech | `HTML5` `CSS3` `JS` | [Code](https://github.com/yasmeeNelameer/codveda-landing-page) |
+
+#### ⚛️ React, E-Commerce & Management Applications
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **🌴 Tamra (تمرة)** | Modern brand & product storefront web application built with React | `React` `CSS3` `JS` |
+| **🎓 Student Management App** | Interactive student records & management frontend built with React | `React` `JavaScript` |
+| **⌚ Chrono Luxe** | Luxury watch Arabic e-commerce storefront with interactive product showcase | `HTML5` `CSS3` `JS` |
+| **💄 Mikb Beauty** | Cosmetics & skincare brand storefront with editorial product galleries | `HTML5` `CSS3` `JS` |
+| **🛒 WP Store** | Headless/local WordPress Playground e-commerce storefront blueprint | `WordPress` `Node.js` |
+
+#### 🤝 Social Impact & Healthcare Initiatives
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **🍽️ Rescue It (NTI)** | Surplus food-rescue & charity web hub with checkout, charity portal & dashboard | `HTML5` `CSS3` `JS` `JSON` | [Code](https://github.com/yasmeeNelameer/Rescue_It) |
+| **💉 Medicine Donation Hub** | Arabic medication donation & exchange platform connecting donors with patients | `HTML5` `CSS3` `JS` | Local Build |
+
+</details>
 
 <br />
 
@@ -194,37 +237,45 @@
 
 <div align="center">
 
-**AI, Data & Backend**
+**AI, Data Science & Business Intelligence**
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,sklearn,cpp,docker&theme=dark" alt="Python, FastAPI, Scikit-Learn, C++, Docker" />
-
-<br /><br />
-
-**Frontend, Workflow & Cloud**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,vercel&theme=dark" alt="HTML5, CSS3, JavaScript, Git, GitHub, VS Code, Vercel" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,sklearn,mysql,docker,cpp&theme=dark" alt="Python, FastAPI, Scikit-Learn, MySQL, Docker, C++" />
 
 <br /><br />
 
-<sub>Also working daily with: <code>Streamlit</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Jupyter Notebook</code> · <code>Pydantic</code> · <code>Uvicorn</code> · <code>AI Agents</code></sub>
+**Frontend & Full-Stack Web**
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,bootstrap,html,css,js,nodejs,express&theme=dark" alt="React, Tailwind CSS, Vite, Bootstrap, HTML5, CSS3, JavaScript, Node.js, Express" />
+
+<br /><br />
+
+**Platforms & Workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,wordpress&theme=dark" alt="Git, GitHub, VS Code, Vercel, WordPress" />
+
+<br /><br />
+
+<sub>Also building with: <code>Power BI</code> · <code>SQL Server (SSMS)</code> · <code>Streamlit</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Jupyter Notebook</code> · <code>React Router</code> · <code>AI Agents</code></sub>
 
 </div>
 
 <br />
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      EXPERIENCE & JOURNEY                       -->
+<!--                   EXPERIENCE, TRAINING & EDU                    -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <details>
-  <summary><strong>✦ Experience &amp; Academic Journey</strong> <sub>(click to expand)</sub></summary>
+  <summary><strong>✦ Experience, Internships &amp; Training</strong> <sub>(click to expand)</sub></summary>
   <br />
 
-| Role / Milestone | Organization | Highlights |
+| Role / Track | Organization | Highlights |
 | :--- | :--- | :--- |
-| **Front-End Development Intern** | Codveda Technology | Engineered responsive, modern landing pages with clean CSS architecture & interactive JavaScript. |
-| **Data Analytics Intern** | Oasis Infobyte (OIBSIP) | Delivered end-to-end Customer Segmentation & Retail Sales Exploratory Data Analysis in Jupyter Notebooks. |
-| **B.Sc. Student — CS & AI** | Faculty of Computers & AI | Deepening foundations in Machine Learning, Data Structures, Algorithms (C++/Python), and Full-Stack Web Engineering. |
+| **Front-End Development Intern** | Codveda Technology | Built responsive landing pages and interactive web apps (`Tide Wellness Tracker`, `Codveda Landing Page`). |
+| **Data Analytics Intern** | Oasis Infobyte (OIBSIP) | Delivered end-to-end Customer Segmentation & Retail Sales Exploratory Data Analysis in Python & Jupyter. |
+| **Web Development Trainee** | NTI (National Telecommunication Institute) | Built full multi-page web platforms including **Rescue It** food-rescue & charity web application. |
+| **Tech & AI Tracks** | ITI | Hands-on practical projects spanning modern web engineering, analytics, and structured AI workflows. |
+| **B.Sc. Student — CS & AI** | Faculty of Computers & AI | Deepening foundations in Machine Learning, Data Structures, Databases (SQL/MySQL), and Full-Stack Engineering. |
 
 </details>
 
